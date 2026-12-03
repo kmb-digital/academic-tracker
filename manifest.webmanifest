@@ -1,14 +1,14 @@
 {
   "id": "/academic-tracker/",
-  "name": "Academic Performance Tracker",
-  "short_name": "KMB Tracker",
+  "name": "Tracker",
+  "short_name": "Tracker",
   "description": "Intervention case tracking for the IB Diploma Programme, Kolej MARA Banting.",
   "lang": "en",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0D2661",
+  "background_color": "#0A1740",
   "theme_color": "#1F3A5F",
   "icons": [
     { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
