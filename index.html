@@ -24,13 +24,17 @@
 <meta name="twitter:card" content="summary">
 
 <!-- THE ONE LINE TO EDIT if the Apps Script deployment URL ever changes -->
-<script>var APP_URL = "https://script.google.com/a/macros/kmb-digital-unit.net/s/AKfycbxXV4kBA86gPcNsgc_1akT93ci0Sbk_UQ76KG2K09LqcBNEIBh64HRLD1PteZwQKr2Veg/exec";</script>
+<script>var APP_URL = "https://script.google.com/macros/s/AKfycbxXV4kBA86gPcNsgc_1akT93ci0Sbk_UQ76KG2K09LqcBNEIBh64HRLD1PteZwQKr2Veg/exec";</script>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;background:#0D2661;overflow:hidden}
+html,body{height:100%;overflow:hidden}
+/* Top band matches the app header, bottom band matches its tab bar, so the phone's status
+   bar and gesture area blend in when the app is installed. */
+html{background:linear-gradient(#1F3A5F 50%,#15293F 50%)}
+body{background:transparent}
 body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
-#app{position:fixed;inset:0;width:100%;height:100%;border:0;background:#FAF6EC;opacity:0;transition:opacity .35s}
+#app{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);bottom:env(safe-area-inset-bottom,0px);width:100%;border:0;background:#FAF6EC;opacity:0;transition:opacity .35s}
 #app.on{opacity:1}
 #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;
         background:radial-gradient(circle at 50% 40%,#1b3f94 0,#0D2661 60%,#071538 100%);transition:opacity .35s}
