@@ -34,7 +34,8 @@ html,body{height:100%;overflow:hidden}
 html{background:linear-gradient(#1F3A5F 50%,#15293F 50%)}
 body{background:transparent}
 body{font-family:"Segoe UI",system-ui,-apple-system,sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
-#app{position:fixed;left:0;right:0;top:env(safe-area-inset-top,0px);bottom:env(safe-area-inset-bottom,0px);width:100%;border:0;background:#FAF6EC;opacity:0;transition:opacity .35s}
+/* An iframe does not stretch between top and bottom the way a div does, so the height is spelled out. */
+#app{position:fixed;left:0;top:env(safe-area-inset-top,0px);width:100%;height:calc(100% - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));border:0;background:#FAF6EC;opacity:0;transition:opacity .35s}
 #app.on{opacity:1}
 #splash{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:24px;
         background:radial-gradient(circle at 50% 40%,#1b3f94 0,#0D2661 60%,#071538 100%);transition:opacity .35s}

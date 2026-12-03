@@ -1,7 +1,7 @@
 /* Keeps only the app shell (this page, manifest, icons) for fast start and a friendly
    offline message. Case data is never cached: it lives in the Apps Script app, which is
    a different origin and is not touched here. Bump VERSION to force a refresh. */
-var VERSION = 'kmb-tracker-shell-v2';
+var VERSION = 'kmb-tracker-shell-v3';
 var SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'];
 
 self.addEventListener('install', function(e){
